@@ -22,6 +22,13 @@ non-steady-state migration coefficient cannot be directly compared with chloride
 other test methods, such as the non-steady-state immersion
 test or the steady-state migration test.
 
+
+## SAMPLING
+The method requires cylindrical specimens with a diameter of 100 mm and a thickness of 50 mm, sliced from cast cylinders or drilled cores with a minimum length of 100 mm. The cylinders and cores should meet the requirements described in NT BUILD 201 and NT BUILD 202 respectively. Three specimens should be used in the test.
+
+## TEST METHOD
+An external electrical potential is applied axially across the specimen and forces the chloride ions outside to migrate into the specimen. After a certain test duration, the specimen is axially split and a silver nitrate solution is sprayed on to one of the freshly split sections. The chloride penetration depth can then be measured from the visible white silver chloride precipitation, after which the chloride migration.
+
 <br>
 
 ## Materials & Equiment needed:
