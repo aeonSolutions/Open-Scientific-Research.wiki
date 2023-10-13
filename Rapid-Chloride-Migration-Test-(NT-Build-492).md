@@ -5,7 +5,7 @@
    <img height="150px" src="https://github.com/aeonSolutions/AeonLabs_openscience-Smart-Data-Acquisition-for-Electric-Tension-and-Current/blob/main/media/chloride_test_specimens.jpeg">
 </p>
 
-- Materials & Equiment needed:
+## Materials & Equiment needed:
   - [Stainless Steel Mesh](https://s.click.aliexpress.com/e/_DEX86gx)
   - [Stainless Steel Hose Clamp](https://s.click.aliexpress.com/e/_DnBocmn)
   - [ID 16-100mm Silicone Hose](https://s.click.aliexpress.com/e/_Dk4SSMj)
@@ -15,7 +15,7 @@
 
 <br>
 
-## What one additionally needs
+## Data Acquisition
 - [ Smart Data Acquisition for Electric Tension and Current ](https://github.com/aeonSolutions/AeonLabs_openscience-Smart-Data-Acquisition-for-Electric-Tension-and-Current)
 
 <br />
