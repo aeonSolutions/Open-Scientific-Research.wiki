@@ -14,3 +14,9 @@
   - [Double Wire Plug-In Connector](https://s.click.aliexpress.com/e/_DmNo2CF)
 
 <br>
+
+## What one additionally needs
+- [ Smart Data Acquisition for Electric Tension and Current ](https://github.com/aeonSolutions/AeonLabs_openscience-Smart-Data-Acquisition-for-Electric-Tension-and-Current)
+
+<br />
+<br />
