@@ -1,11 +1,6 @@
-<br />
-<br />
-
 ### Join the Beta Program
 Join the beta program to test and debug to provide feedback, ideas, modifications, suggestions, improvements. And in return, write your own article blog or post on social media about it. See participation conditions on the [Wiki](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Beta-Participation-Agreement).  
 
-<br />
-<br />
 <br>
 
 ## Contributing
@@ -31,9 +26,6 @@ Please make sure tests pass before committing, and add new tests for new additio
 - Licensing 
   - [AeonLabs Solutions for Open Hardware & Source Development](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/AeonLabs-Solutions-for-Open-Hardware-&-Source-Development)
 
-<br>
-
-<br>
 <br>
 
 ## Author
