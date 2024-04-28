@@ -1,0 +1,37 @@
+■ 37 peer review records of 33 manuscripts on the Web of Science ID: AAZ-9463-2021
+
+2024 <br>
+■ Invited to be a reviewer for the Journal Smart Materials and Structures 4.1 I.F. <br>
+"Research on wireless monitoring system and algorithm for preload force utilizing machine learning and electromechanical impedance" <br>
+■ Invited to be a reviewer for the International Journal of Mathematical, Engineering and Management Sciences <br>
+"Human-Centered Software Engineering: Rethinking the Interplay of Human-Computer Interaction and Software Engineering in the Age of Digital Transformation" <br>
+
+2023 <br>
+■ Invited to be a reviewer for the  Physica Scripta J. 2.9 I.F. <br>
+"Distributed Fiber Optic Acoustic Sensing System intrusion full event recognition based on 1-D MFEWnet" <br>
+■ Invited to be a reviewer for the  Engineering Research Express J. 1.7 I.F. <br>
+"Intelligent Passive Infrared Sensor-based Learning Vector Quantization for Human Detection" <br>
+■ Invited to be a reviewer for the Journal Modelling and Simulation in Materials Science and Engineering <br>
+"A machine learning based prediction of elasto-plastic response of a short fiber reinforced polymer (SFRP) composite" <br>
+■ Invited to be a reviewer for the 18th IBPSA International Conference and Exhibition Building Simulation 2023 Shanghai, China ( https://bs2023.org ) <br>
+
+2022 <br>
+■ Invited to be a reviewer at IOP Publishing  <br>
+■  Invited to review for the International Journal of Construction and Supply Chain Management (SJR 0.23) <br>
+"Critical Review of Construction Progress Measurement and Accurate Methods by Using Field Estimates" <br>
+■ Invited to review for the International Journal Structural Health Monitoring  5.7 I.F. <br>
+ "Machine-Learning Based Damage Sensing and Self-Healing of Carbon Fiber/Nylon Composites via Addressable Conducting Networks" <br>
+
+2009 <br>
+■ Invited to review for the International Journal Construction and Building Materials ( 7.7 I.F.) <br>
+"Shear strengthening of RC beams with textile reinforced concrete (TRC) plate" <br>
+https://www.sciencedirect.com/science/article/abs/pii/S0950061810001285 <br>
+
+2007-2009 <br>
+■  Junior reviewer for abstract acceptance at <br>
+- ICPIC international conference
+- Durability of Concrete Ph.D. workshop
+
+■ Web of Science ID: AAZ-9463-2021 <br>
+■ ORCID ID 0000-0002-5910-5179 <br>
+■ Scopus ID 57197610949 <br>
