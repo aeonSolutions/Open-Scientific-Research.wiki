@@ -8,7 +8,7 @@ Last update 28-04-2024
 
 <br>
 
-■ 37 peer review records of 33 manuscripts on the Web of Science ID: AAZ-9463-2021
+**37 peer-reviewed records of 33 manuscripts on the Web of Science ID: AAZ-9463-2021. [Three are now published](https://aeonsolutions.github.io/publications/peer_reviews.html) in Journals of their fields of knowledge.**
 
 2024 <br>
 ■ Invited to be a reviewer for the Journal Smart Materials and Structures 4.1 I.F. <br>
