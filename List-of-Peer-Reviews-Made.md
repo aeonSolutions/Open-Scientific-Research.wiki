@@ -3,12 +3,12 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/Open-Scientific-Research?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 28-04-2024
+Last update 01-06-2024
 </div>
 
 <br>
 
-**37 peer-reviewed records of 33 manuscripts on the Web of Science ID: AAZ-9463-2021. [Three are now published](https://aeonsolutions.github.io/publications/peer_reviews.html) in Journals of their fields of knowledge.**
+**38 peer-reviewed records of 33 manuscripts on the Web of Science ID: AAZ-9463-2021. [Three are now published](https://aeonsolutions.github.io/publications/peer_reviews.html) in Journals of their fields of knowledge.**
 
 2024 <br>
 ■ Invited to be a reviewer for the Journal Smart Materials and Structures 4.1 I.F. <br>
