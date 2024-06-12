@@ -3,7 +3,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/Open-Scientific-Research?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 01-06-2024
+Last update 11-06-2024
 </div>
 
 <br>
@@ -52,9 +52,24 @@ https://www.sciencedirect.com/science/article/abs/pii/S0950061810001285 <br>
 ## Contributions made
 Below are listed all contributions made to advance Open Scientific research and usage of open-source software and open hardware electronics in science.  
  
-### I.Q.S.S. dataverse.org
+### [Dataverse.org on Github](https://github.com/IQSS/dataverse/issues)
 - [Feature Request #10622 : When adding a dataset it is missing a form field to add an external data repository web address](https://github.com/IQSS/dataverse/issues/10622)
 - [Issue #10621 : Video files not resizing properly on Opera browser](https://github.com/IQSS/dataverse/issues/10621)
 - [Issue #9687 : Register a smart data acquisition device / dataLogger to a dataverse when starting a laboratory experiment](https://github.com/IQSS/dataverse/issues/9687)
 - [Issue #9687 : Register a smart data acquisition device / dataLogger to a dataverse when starting a laboratory experiment](https://github.com/IQSS/dataverse/issues/9687)
 - [Issue #8956 : DAQ smart devices: API to automate publishing of live data collected on my research experiments ](https://github.com/IQSS/dataverse/issues/8956)
+
+<br>
+
+### [![CodeFactor](https://www.codefactor.io/repository/github/aeonsolutions/openscience-dataverse-api-c-library/badge)](https://www.codefactor.io/repository/github/aeonsolutions/openscience-dataverse-api-c-library) [Dataverse API C++ library](https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library) <sup>(2022-)</sup>
+**current project Total: > 300 work.h**
+
+The Dataverse Project is an open-source web application to share, preserve, cite, explore, and analyze research data. It facilitates making data available to others and allows you to replicate others' work more easily. Researchers, journals, data authors, publishers, data distributors, and affiliated institutions all receive academic credit and web visibility. Funded by Harvard University and Powered by Open Scholar.
+
+<p align="center">
+  <a href="https://dataverse.org">
+      <img src="https://github.com/aeonSolutions/OpenScience-Dataverse-API-C-library/blob/main/dataverse_r_project.png"  height="70">
+  </a>
+</p>
+
+<br>
