@@ -8,6 +8,7 @@ Last update 01-06-2024
 
 <br>
 
+## Peer-Reviews
 **38 peer-reviewed records of 33 manuscripts on the Web of Science ID: AAZ-9463-2021. [Three are now published](https://aeonsolutions.github.io/publications/peer_reviews.html) in Journals of their fields of knowledge.**
 
 2024 <br>
@@ -45,3 +46,15 @@ https://www.sciencedirect.com/science/article/abs/pii/S0950061810001285 <br>
 ■ Web of Science ID: AAZ-9463-2021 <br>
 ■ ORCID ID 0000-0002-5910-5179 <br>
 ■ Scopus ID 57197610949 <br>
+
+<br>
+
+## Contributions made
+Below are listed all contributions made to advance Open Scientific research and usage of open-source software and open hardware electronics in science.  
+ 
+### I.Q.S.S. dataverse.org
+- [Feature Request #10622 : When adding a dataset it is missing a form field to add an external data repository web address](https://github.com/IQSS/dataverse/issues/10622)
+- [Issue #10621 : Video files not resizing properly on Opera browser](https://github.com/IQSS/dataverse/issues/10621)
+- [Issue #9687 : Register a smart data acquisition device / dataLogger to a dataverse when starting a laboratory experiment](https://github.com/IQSS/dataverse/issues/9687)
+- [Issue #9687 : Register a smart data acquisition device / dataLogger to a dataverse when starting a laboratory experiment](https://github.com/IQSS/dataverse/issues/9687)
+- [Issue #8956 : DAQ smart devices: API to automate publishing of live data collected on my research experiments ](https://github.com/IQSS/dataverse/issues/8956)
