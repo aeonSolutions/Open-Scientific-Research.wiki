@@ -3,15 +3,17 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/Open-Scientific-Research?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 11-07-2024
+Last update 31-07-2024
 </div>
 
 <br>
 
 ## Peer-Reviews
-**41 peer-reviewed records of 33 manuscripts on the Web of Science ID: AAZ-9463-2021. [Four* are now published](https://aeonsolutions.github.io/publications/peer_reviews.html) in Journals of their fields of knowledge.**
+**41 peer-reviewed records of 34 manuscripts on the Web of Science ID: AAZ-9463-2021. [Four* are now published](https://aeonsolutions.github.io/publications/peer_reviews.html) in Journals of their fields of knowledge.**
 
 2024 <br>
+■ Invited to be a reviewer for the Physica Scripta J. 2.6 I.F. <br>
+"Brillouin and Raman Distributed Fiber Optic Sensing based on Machine Learning Techniques: A Review" <br>
 ■ Invited to be a reviewer for the Journal Smart Materials and Structures 4.1 I.F. <br>
 "Research on wireless monitoring system and algorithm for preload force utilizing machine learning and electromechanical impedance" <br>
 ■ Invited to be a reviewer for the International Journal of Mathematical, Engineering and Management Sciences 1.6 I.F.<br>
