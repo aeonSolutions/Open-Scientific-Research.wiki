@@ -3,13 +3,13 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/Open-Scientific-Research?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 31-07-2024
+Last update 05-08-2024
 </div>
 
 <br>
 
 ## Peer-Reviews
-**41 peer-reviewed records of 34 manuscripts on the Web of Science ID: AAZ-9463-2021. [Four* are now published](https://aeonsolutions.github.io/publications/peer_reviews.html) in Journals of their fields of knowledge.**
+**42 peer-reviewed records of 34 manuscripts on the Web of Science ID: AAZ-9463-2021. [Four* are now published](https://aeonsolutions.github.io/publications/peer_reviews.html) in Journals of their fields of knowledge.**
 
 2024 <br>
 ■ Invited to be a reviewer for the Physica Scripta J. 2.6 I.F. <br>
