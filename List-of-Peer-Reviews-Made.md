@@ -1,4 +1,4 @@
- **Navigation** | [AeonLabs Main Index](https://github.com/aeonSolutions/aeonSolutions/blob/main/aeonSolutions-Main-Index.md)  >>  [Open Science Research Projects](https://github.com/aeonSolutions/Open-Scientific-Research) >> List of Peer Reviews Made
+ **Navigation** | [AeonLabs Main Index](https://github.com/aeonSolutions/aeonSolutions/blob/main/aeonSolutions-Main-Index.md)  >>  [Open Scientific Research](https://github.com/aeonSolutions/Open-Scientific-Research) >> List of Peer Reviews Made
 
 
 <div align="right">
