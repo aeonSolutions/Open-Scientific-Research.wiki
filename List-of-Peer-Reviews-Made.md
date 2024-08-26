@@ -10,7 +10,7 @@ Last update 05-08-2024
 <br>
 
 ## Peer-Reviews
-**42 peer-reviewed records of 34 manuscripts on the Web of Science ID: AAZ-9463-2021. [Four* are now published](https://aeonsolutions.github.io/publications/peer_reviews.html) in Journals of their fields of knowledge.**
+**42 peer-reviewed records of 34 manuscripts on the Web of Science ID: AAZ-9463-2021. [Four are now published](https://aeonsolutions.github.io/publications/peer_reviews.html) in Journals of their fields of knowledge.**
 
 2024 <br>
 ■ Invited to be a reviewer for the Physica Scripta J. 2.6 I.F. <br>
