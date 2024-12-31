@@ -4,13 +4,13 @@
 <div align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
  <a href="https://github-com.translate.goog/aeonSolutions/Open-Scientific-Research?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 11-11-2024
+Last update 31-12-2024
 </div>
 
 <br>
 
 ## Peer-Reviews
-**44 peer-reviewed records of 36 manuscripts on the Web of Science ID: AAZ-9463-2021. [Four are now published](https://aeonsolutions.github.io/publications/peer_reviews.html) in Journals of their fields of knowledge.**
+**45 peer-reviewed records of 36 manuscripts on the Web of Science ID: AAZ-9463-2021. [Four are now published](https://aeonsolutions.github.io/publications/peer_reviews.html) in Journals of their fields of knowledge.**
 
 2024 <br>
 ■ Invited to be a reviewer for the Journal [Engineering Research Express](https://iopscience.iop.org/journal/2631-8695) 1.5 I.F. hosted by [IOP Science](https://iopscience.iop.org/) <br>
